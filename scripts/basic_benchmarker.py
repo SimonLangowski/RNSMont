@@ -4,7 +4,9 @@ import sys
 import tempfile
 import os
 if os.name == "posix":
-    from cuda import cuda, cudart, nvrtc
+    from cuda.bindings import driver as cuda
+    from cuda.bindings import runtime as cudart
+    from cuda.bindings import nvrtc
 import os
 import subprocess
 import numpy as np
